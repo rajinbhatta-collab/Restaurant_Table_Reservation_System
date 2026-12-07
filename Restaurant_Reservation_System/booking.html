@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tablely - Book a Table</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header class="page-header">
+        <h1>Reserve Your Table</h1>
+        <p>Book your table and enjoy a wonderful dining experience.</p>
+    </header>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Food Menu</a>
+        <a href="booking.html">Book a Table</a>
+        <a href="contact.html">Contact Us</a>
+    </nav>
+    <main class="page-content form-area">
+        <h2>Customer Booking Details</h2>
+        <form id="bookingForm">
+            <label for="fullName">Full Name:</label>
+            <input type="text" id="fullName" required placeholder="Enter your full name">
+
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" required placeholder="Enter your email">
+
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" required placeholder="Enter phone number">
+
+            <label for="restaurant">Choose Restaurant:</label>
+            <select id="restaurant" required>
+                <option value="">-- Select a Restaurant --</option>
+                <option value="Himalayan Momo House">Himalayan Momo House</option>
+                <option value="Classic Oven Pizza">Classic Oven Pizza</option>
+                <option value="Spice Garden Kitchen">Spice Garden Kitchen</option>
+                <option value="The Burger Corner">The Burger Corner</option>
+                <option value="Noodle Street Cafe">Noodle Street Cafe</option>
+            </select>
+
+            <label for="bookingDate">Booking Date:</label>
+            <input type="date" id="bookingDate" required>
+
+            <label for="bookingTime">Booking Time:</label>
+            <input type="time" id="bookingTime" required>
+
+            <label for="people">Number of People:</label>
+            <input type="number" id="people" min="1" max="20" required>
+
+            <label for="requests">Special Requests:</label>
+            <textarea id="requests" rows="4" placeholder="Any special requests?"></textarea>
+
+            <button type="submit">Confirm Booking</button>
+            <button type="reset" class="clear-button">Clear Form</button>
+        </form>
+        <p id="message"></p>
+        <h2>My Bookings</h2>
+        <div id="bookingList">Your confirmed bookings will appear here.</div>
+    </main>
+    <footer><p>Thank you for choosing Tablely Restaurant!</p></footer>
+</body>
+</html>
