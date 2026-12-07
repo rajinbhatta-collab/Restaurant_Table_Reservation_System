@@ -26,31 +26,6 @@ Tablely is a simple restaurant table reservation website. It allows customers to
 - **JavaScript** – handles the booking form and displays saved bookings.
 - **Browser Local Storage** – saves booking details in the browser on the device being used.
 
-## Project Structure
-
-```text
-Restaurant_Reservation_System/
-├── index.html
-├── menu.html
-├── booking.html
-├── contact.html
-├── style.css
-├── script.js
-├── README.md
-└── image/
-    ├── chowmin.jpg
-    ├── coldcoffee.jpg
-    ├── momo.jpg
-    ├── mangojuice.jpg
-    ├── Pizza.jpg
-    ├── cocacola.jpg
-    ├── burger.jpg
-    ├── french fries.jpg
-    ├── ChocolateMilkshake.jpg
-    ├── biryani.jpg
-    └── lemonjuice.jpg
-```
-
 ## How to Run the Project
 
 1. Download or clone this project repository.
@@ -58,12 +33,10 @@ Restaurant_Reservation_System/
 3. Open the `Restaurant_Reservation_System` folder.
 4. Open `index.html` in a web browser such as Google Chrome or Microsoft Edge.
 
-### Optional: Run with Visual Studio Code
-
-1. Open the `Restaurant_Reservation_System` folder in Visual Studio Code.
-2. If you have the **Live Server** extension installed, right-click `index.html`.
-3. Select **Open with Live Server**.
-4. The website will open in your default browser.
+5. Open the `Restaurant_Reservation_System` folder in Visual Studio Code.
+6. If you have the **Live Server** extension installed, right-click `index.html`.
+7. Select **Open with Live Server**.
+8. The website will open in your default browser.
 
 No database, server, or additional package installation is required.
 
